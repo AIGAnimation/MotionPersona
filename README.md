@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://motionpersona25.github.io/"><b>Homepage</b></a> ·
+  <a href="https://motionpersona25.github.io/demo/"><b>Online Demo</b></a> ·
   <a href="https://arxiv.org/abs/2506.00173"><b>arXiv</b></a> ·
   <a href="https://huggingface.co/spaces/myshi/MotionPersona-Viewer"><b>Data Preview</b></a> ·
   <a href="https://github.com/AIGAnimation/MotionPersona"><b>Code</b></a> ·
@@ -149,6 +150,9 @@ post-process: toe contact locking with two-bone leg IK, following Daniel Holden'
 An interactive scene: a trajectory controller turns keyboard / gamepad input into the 45-frame trajectory plan, the
 model generates the motion chunk by chunk in a background thread, and persona, style and body (10 shape sliders) can
 be changed at any time.
+
+**[Try it in your browser](https://motionpersona25.github.io/demo/)**: nothing to install, about 110 MB on the first
+visit. The instructions below are for the desktop version.
 
 <table>
   <tr>

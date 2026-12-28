@@ -1,0 +1,15 @@
+{
+ "variant": "V6",
+ "overrides": "experiment=codec_wave name=vae_v6_v6 paths.run_dir=save/codec_v6/vae_v6_v6 diffusion.dec_mode=query diffusion.refine_layers=3",
+ "finished": "2026-09-12 22:28:17",
+ "ckpt_sha256": {
+  "best.ckpt": "8a95e72a54408f82c555d56580f835dc40960b51ea1ea4b2c17f011754969f8b",
+  "last.ckpt": "a2fb071522df0f15df4a487e47d83fea467304b12dea9237c4d741a8ee466323",
+  "weights_10.ckpt": "ff17fcf63f140a7e1f7bdc4397a17e9f99548c00be54b461c066918044d379bc",
+  "weights_20.ckpt": "b9532133507bd5c5e54a80233cd92c73f0ef2497be29507a92db5b7bf2e21848",
+  "weights_30.ckpt": "28045230f7a5ce3defd6c58fb342baea2e2f63f2160fa9bc7454293c4aafb96e",
+  "weights_40.ckpt": "27821a65f58ee443486db64c0563078ba9a52f6e745286b2f14e4f8679e672e3",
+  "weights_50.ckpt": "876188c5a466d3002ba8932c1b1e373579f123de36e592835234b8d7d03ab64c"
+ },
+ "wave": "codec_v6 (A107) screening: 60 ep x 3000 it x 2 ranks x 1024"
+}

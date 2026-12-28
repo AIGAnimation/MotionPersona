@@ -1,0 +1,190 @@
+paper_table,paper_row,paper_column,paper_value,logged_value,log_file,log_method,log_test_set,log_column,transform,rounding
+Table 1 (main),"CAMDM, own",FPD pose,0.30,0.3004,results/v6_tab_main.csv,CAMDM,own,fpd_static,,direct
+Table 1 (main),"CAMDM, own",FPD contact,1.90,1.8968,results/v6_tab_main.csv,CAMDM,own,fpd_contact,,direct
+Table 1 (main),"CAMDM, own",Jerk,0.65,0.6541,results/v6_tab_main.csv,CAMDM,own,toe_jerk_med,,direct
+Table 1 (main),"CAMDM, own",Skate,0.60,0.6037,results/v6_tab_main.csv,CAMDM,own,skate,,direct
+Table 1 (main),"CAMDM, own",IoU,0.49,0.4943,results/v6_tab_main.csv,CAMDM,own,iou,,direct
+Table 1 (main),"CAMDM, own",Pen. %,49.0,48.9868,results/v6_tab_main.csv,CAMDM,own,pen,x100,direct
+Table 1 (main),"CAMDM, own",Seam,3.52,3.5234,results/v6_tab_main.csv,CAMDM,own,seam_cm,,direct
+Table 1 (main),"CAMDM, seen",FPD pose,0.28,0.2750,results/v6_tab_main.csv,CAMDM,seen,fpd_static,,two-step (3 then 2 decimals)
+Table 1 (main),"CAMDM, seen",FPD contact,3.28,3.2756,results/v6_tab_main.csv,CAMDM,seen,fpd_contact,,direct
+Table 1 (main),"CAMDM, seen",Jerk,0.51,0.5112,results/v6_tab_main.csv,CAMDM,seen,toe_jerk_med,,direct
+Table 1 (main),"CAMDM, seen",Skate,0.53,0.5295,results/v6_tab_main.csv,CAMDM,seen,skate,,direct
+Table 1 (main),"CAMDM, seen",IoU,0.50,0.5038,results/v6_tab_main.csv,CAMDM,seen,iou,,direct
+Table 1 (main),"CAMDM, seen",Pen. %,21.8,21.7975,results/v6_tab_main.csv,CAMDM,seen,pen,x100,direct
+Table 1 (main),"CAMDM, seen",Seam,3.10,3.0975,results/v6_tab_main.csv,CAMDM,seen,seam_cm,,direct
+Table 1 (main),"CAMDM, withheld",FPD pose,0.27,0.2741,results/v6_tab_main.csv,CAMDM,withheld,fpd_static,,direct
+Table 1 (main),"CAMDM, withheld",FPD contact,3.25,3.2530,results/v6_tab_main.csv,CAMDM,withheld,fpd_contact,,direct
+Table 1 (main),"CAMDM, withheld",Jerk,0.51,0.5107,results/v6_tab_main.csv,CAMDM,withheld,toe_jerk_med,,direct
+Table 1 (main),"CAMDM, withheld",Skate,0.53,0.5274,results/v6_tab_main.csv,CAMDM,withheld,skate,,direct
+Table 1 (main),"CAMDM, withheld",IoU,0.51,0.5055,results/v6_tab_main.csv,CAMDM,withheld,iou,,direct
+Table 1 (main),"CAMDM, withheld",Pen. %,21.8,21.7747,results/v6_tab_main.csv,CAMDM,withheld,pen,x100,direct
+Table 1 (main),"CAMDM, withheld",Seam,3.10,3.0970,results/v6_tab_main.csv,CAMDM,withheld,seam_cm,,direct
+Table 1 (main),"CAMDM, heldout",FPD pose,0.28,0.2749,results/v6_tab_main.csv,CAMDM,heldout,fpd_static,,two-step (3 then 2 decimals)
+Table 1 (main),"CAMDM, heldout",FPD contact,3.42,3.4180,results/v6_tab_main.csv,CAMDM,heldout,fpd_contact,,direct
+Table 1 (main),"CAMDM, heldout",Jerk,0.51,0.5116,results/v6_tab_main.csv,CAMDM,heldout,toe_jerk_med,,direct
+Table 1 (main),"CAMDM, heldout",Skate,0.53,0.5257,results/v6_tab_main.csv,CAMDM,heldout,skate,,direct
+Table 1 (main),"CAMDM, heldout",IoU,0.50,0.5012,results/v6_tab_main.csv,CAMDM,heldout,iou,,direct
+Table 1 (main),"CAMDM, heldout",Pen. %,23.9,23.8721,results/v6_tab_main.csv,CAMDM,heldout,pen,x100,direct
+Table 1 (main),"CAMDM, heldout",Seam,3.11,3.1093,results/v6_tab_main.csv,CAMDM,heldout,seam_cm,,direct
+Table 1 (main),"Ours, own",FPD pose,0.32,0.3198,results/v6_tab_main.csv,ours,own,fpd_static,,direct
+Table 1 (main),"Ours, own",FPD contact,1.70,1.7018,results/v6_tab_main.csv,ours,own,fpd_contact,,direct
+Table 1 (main),"Ours, own",Jerk,0.66,0.6554,results/v6_tab_main.csv,ours,own,toe_jerk_med,,direct
+Table 1 (main),"Ours, own",Skate,0.49,0.4901,results/v6_tab_main.csv,ours,own,skate,,direct
+Table 1 (main),"Ours, own",IoU,0.54,0.5402,results/v6_tab_main.csv,ours,own,iou,,direct
+Table 1 (main),"Ours, own",Pen. %,1.0,0.9714,results/v6_tab_main.csv,ours,own,pen,x100,direct
+Table 1 (main),"Ours, own",Seam,3.45,3.4452,results/v6_tab_main.csv,ours,own,seam_cm,,direct
+Table 1 (main),"Ours, seen",FPD pose,0.26,0.2580,results/v6_tab_main.csv,ours,seen,fpd_static,,direct
+Table 1 (main),"Ours, seen",FPD contact,1.57,1.5699,results/v6_tab_main.csv,ours,seen,fpd_contact,,direct
+Table 1 (main),"Ours, seen",Jerk,0.51,0.5070,results/v6_tab_main.csv,ours,seen,toe_jerk_med,,direct
+Table 1 (main),"Ours, seen",Skate,0.45,0.4526,results/v6_tab_main.csv,ours,seen,skate,,direct
+Table 1 (main),"Ours, seen",IoU,0.55,0.5543,results/v6_tab_main.csv,ours,seen,iou,,direct
+Table 1 (main),"Ours, seen",Pen. %,0.4,0.3758,results/v6_tab_main.csv,ours,seen,pen,x100,direct
+Table 1 (main),"Ours, seen",Seam,2.98,2.9821,results/v6_tab_main.csv,ours,seen,seam_cm,,direct
+Table 1 (main),"Ours, withheld",FPD pose,0.26,0.2558,results/v6_tab_main.csv,ours,withheld,fpd_static,,direct
+Table 1 (main),"Ours, withheld",FPD contact,1.56,1.5566,results/v6_tab_main.csv,ours,withheld,fpd_contact,,direct
+Table 1 (main),"Ours, withheld",Jerk,0.51,0.5067,results/v6_tab_main.csv,ours,withheld,toe_jerk_med,,direct
+Table 1 (main),"Ours, withheld",Skate,0.45,0.4531,results/v6_tab_main.csv,ours,withheld,skate,,direct
+Table 1 (main),"Ours, withheld",IoU,0.56,0.5548,results/v6_tab_main.csv,ours,withheld,iou,,two-step (3 then 2 decimals)
+Table 1 (main),"Ours, withheld",Pen. %,0.4,0.3961,results/v6_tab_main.csv,ours,withheld,pen,x100,direct
+Table 1 (main),"Ours, withheld",Seam,2.98,2.9834,results/v6_tab_main.csv,ours,withheld,seam_cm,,direct
+Table 1 (main),"Ours, heldout",FPD pose,0.26,0.2577,results/v6_tab_main.csv,ours,heldout,fpd_static,,direct
+Table 1 (main),"Ours, heldout",FPD contact,1.60,1.5975,results/v6_tab_main.csv,ours,heldout,fpd_contact,,direct
+Table 1 (main),"Ours, heldout",Jerk,0.51,0.5114,results/v6_tab_main.csv,ours,heldout,toe_jerk_med,,direct
+Table 1 (main),"Ours, heldout",Skate,0.45,0.4473,results/v6_tab_main.csv,ours,heldout,skate,,direct
+Table 1 (main),"Ours, heldout",IoU,0.56,0.5583,results/v6_tab_main.csv,ours,heldout,iou,,direct
+Table 1 (main),"Ours, heldout",Pen. %,0.4,0.3574,results/v6_tab_main.csv,ours,heldout,pen,x100,direct
+Table 1 (main),"Ours, heldout",Seam,3.00,2.9957,results/v6_tab_main.csv,ours,heldout,seam_cm,,direct
+Table 1 (main),"CAMDM, own","Spread kept, Dyn.",0.43,0.4265,results/v6_tab_main.csv,CAMDM,own,spread_dyn,,direct
+Table 1 (main),"Ours, own","Spread kept, Dyn.",0.42,0.4157,results/v6_tab_main.csv,ours,own,spread_dyn,,direct
+Table 1 (main),"CAMDM, own","Spread kept, Amp.",0.55,0.5537,results/v6_tab_main.csv,CAMDM,own,spread_amp,,direct
+Table 1 (main),"Ours, own","Spread kept, Amp.",0.70,0.6947,results/v6_tab_main.csv,ours,own,spread_amp,,two-step (3 then 2 decimals)
+Table 1 (main),MotionPersona-X (data),Skate,0.34,0.3349,results/v6_tab_main.csv,data_x,real_bodies,skate,,two-step (3 then 2 decimals)
+Table 1 (main),MotionPersona-X (data),IoU,0.57,0.5704,results/v6_tab_main.csv,data_x,real_bodies,iou,,direct
+Table 1 (main),MotionPersona-X (data),Pen. %,0.5,0.4685,results/v6_tab_main.csv,data_x,real_bodies,pen,x100,direct
+Table (backbone),"FM pose, 2 steps",FPD pose,1.74,1.7399,results/tab_main_fm_full_v5_8x384.csv,fm_full_v5_8x384,own,fpd_static,,direct
+Table (backbone),"FM pose, 2 steps",FPD contact,288,288.4220,results/tab_main_fm_full_v5_8x384.csv,fm_full_v5_8x384,own,fpd_contact,,direct
+Table (backbone),"FM pose, 2 steps",Pen. %,2.2,2.2066,results/tab_main_fm_full_v5_8x384.csv,fm_full_v5_8x384,own,pen,x100,direct
+Table (backbone),"FM pose, 2 steps",IoU,0.00,0.0000,results/tab_main_fm_full_v5_8x384.csv,fm_full_v5_8x384,own,iou,,direct
+Table (backbone),"DDPM pose, 4 steps",FPD pose,0.28,0.2751,results/v3_tab_main.csv,B2_rawddpm,own,fpd_static,,direct
+Table (backbone),"DDPM pose, 4 steps",FPD contact,1.90,1.8977,results/v3_tab_main.csv,B2_rawddpm,own,fpd_contact,,direct
+Table (backbone),"DDPM pose, 4 steps",Pen. %,18.9,18.9343,results/v3_tab_main.csv,B2_rawddpm,own,pen,x100,direct
+Table (backbone),"DDPM pose, 4 steps",Skate,0.57,0.5678,results/v3_tab_main.csv,B2_rawddpm,own,skate,,direct
+Table (backbone),"DDPM pose, 4 steps",IoU,0.49,0.4908,results/v3_tab_main.csv,B2_rawddpm,own,iou,,direct
+Table (backbone),"DDPM pose, 4 steps",Spread,0.61,0.6143,results/v3_tab_main.csv,B2_rawddpm,own,spread_amp,,direct
+Table (backbone),"FM token, 2 steps",FPD pose,0.32,0.3198,results/v6_tab_main.csv,ours,own,fpd_static,,direct
+Table (backbone),"FM token, 2 steps",FPD contact,1.70,1.7018,results/v6_tab_main.csv,ours,own,fpd_contact,,direct
+Table (backbone),"FM token, 2 steps",Pen. %,1.0,0.9714,results/v6_tab_main.csv,ours,own,pen,x100,direct
+Table (backbone),"FM token, 2 steps",Skate,0.49,0.4901,results/v6_tab_main.csv,ours,own,skate,,direct
+Table (backbone),"FM token, 2 steps",IoU,0.54,0.5402,results/v6_tab_main.csv,ours,own,iou,,direct
+Table (backbone),"FM token, 2 steps",Spread,0.70,0.6947,results/v6_tab_main.csv,ours,own,spread_amp,,two-step (3 then 2 decimals)
+Table (codec ablation),Reference,Rollout Skate,0.49,0.4901,results/v6_tab_codec_abl.csv,ours,own,skate,,direct
+Table (codec ablation),Reference,Rollout IoU,0.54,0.5402,results/v6_tab_codec_abl.csv,ours,own,iou,,direct
+Table (codec ablation),Reference,Rollout Seam,3.45,3.4452,results/v6_tab_codec_abl.csv,ours,own,seam_cm,,direct
+Table (codec ablation),Reference,Rollout Pen. %,1.0,0.9714,results/v6_tab_codec_abl.csv,ours,own,pen,x100,direct
+Table (codec ablation),No beta in the decoder,Rollout Skate,0.55,0.5479,results/v6_tab_codec_abl.csv,C1,own,skate,,direct
+Table (codec ablation),No beta in the decoder,Rollout IoU,0.35,0.3485,results/v6_tab_codec_abl.csv,C1,own,iou,,direct
+Table (codec ablation),No beta in the decoder,Rollout Seam,3.46,3.4621,results/v6_tab_codec_abl.csv,C1,own,seam_cm,,direct
+Table (codec ablation),No beta in the decoder,Rollout Pen. %,42.0,41.9603,results/v6_tab_codec_abl.csv,C1,own,pen,x100,direct
+Table (codec ablation),No boundary frames,Rollout Skate,0.62,0.6209,results/v6_tab_codec_abl.csv,C2,own,skate,,direct
+Table (codec ablation),No boundary frames,Rollout IoU,0.53,0.5290,results/v6_tab_codec_abl.csv,C2,own,iou,,direct
+Table (codec ablation),No boundary frames,Rollout Seam,3.81,3.8107,results/v6_tab_codec_abl.csv,C2,own,seam_cm,,direct
+Table (codec ablation),No boundary frames,Rollout Pen. %,0.9,0.8996,results/v6_tab_codec_abl.csv,C2,own,pen,x100,direct
+Table (codec ablation),Reference,Rollout Lean -> 1,0.70,0.7016,results/sweep_slopes/v6_sweeps_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (codec ablation),No beta in the decoder,Rollout Lean -> 1,0.61,0.6076,results/sweep_slopes/v6_sweeps_c1_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (codec ablation),No boundary frames,Rollout Lean -> 1,1.17,1.1718,results/sweep_slopes/v6_sweeps_c2_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),Reference,FPD pose,0.32,0.3198,results/v6_tab_ablation.csv,ours,own,fpd_static,,direct
+Table (prior ablation),Reference,FPD contact,1.70,1.7018,results/v6_tab_ablation.csv,ours,own,fpd_contact,,direct
+Table (prior ablation),Reference,Skate,0.49,0.4901,results/v6_tab_ablation.csv,ours,own,skate,,direct
+Table (prior ablation),Reference,IoU,0.54,0.5402,results/v6_tab_ablation.csv,ours,own,iou,,direct
+Table (prior ablation),Reference,Track. cm,5.5,5.4669,results/v6_tab_ablation.csv,ours,own,track_cm,,direct
+Table (prior ablation),Reference,Spread,0.70,0.6947,results/v6_tab_ablation.csv,ours,own,spread_amp,,two-step (3 then 2 decimals)
+Table (prior ablation),Reference,Lean -> 1,0.70,0.7016,results/sweep_slopes/v6_sweeps_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),Dropout 0,FPD pose,0.29,0.2933,results/v6_tab_ablation.csv,S6_drop0,own,fpd_static,,direct
+Table (prior ablation),Dropout 0,FPD contact,2.23,2.2338,results/v6_tab_ablation.csv,S6_drop0,own,fpd_contact,,direct
+Table (prior ablation),Dropout 0,Skate,0.53,0.5268,results/v6_tab_ablation.csv,S6_drop0,own,skate,,direct
+Table (prior ablation),Dropout 0,IoU,0.48,0.4772,results/v6_tab_ablation.csv,S6_drop0,own,iou,,direct
+Table (prior ablation),Dropout 0,Track. cm,2.9,2.9384,results/v6_tab_ablation.csv,S6_drop0,own,track_cm,,direct
+Table (prior ablation),Dropout 0,Spread,0.66,0.6607,results/v6_tab_ablation.csv,S6_drop0,own,spread_amp,,direct
+Table (prior ablation),Dropout 0,Lean -> 1,1.28,1.2789,results/sweep_slopes/v6_sweeps_drop0_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),No shape token,FPD pose,0.33,0.3260,results/v6_tab_ablation.csv,P1_noshape,own,fpd_static,,direct
+Table (prior ablation),No shape token,FPD contact,1.90,1.9042,results/v6_tab_ablation.csv,P1_noshape,own,fpd_contact,,direct
+Table (prior ablation),No shape token,Skate,0.65,0.6492,results/v6_tab_ablation.csv,P1_noshape,own,skate,,direct
+Table (prior ablation),No shape token,IoU,0.48,0.4805,results/v6_tab_ablation.csv,P1_noshape,own,iou,,direct
+Table (prior ablation),No shape token,Track. cm,7.8,7.7909,results/v6_tab_ablation.csv,P1_noshape,own,track_cm,,direct
+Table (prior ablation),No shape token,Spread,0.76,0.7601,results/v6_tab_ablation.csv,P1_noshape,own,spread_amp,,direct
+Table (prior ablation),No shape token,Lean -> 1,0.61,0.6126,results/sweep_slopes/v6_sweeps_noshape_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),No persona,FPD pose,0.48,0.4809,results/v6_tab_ablation.csv,P2_nopersona,own,fpd_static,,direct
+Table (prior ablation),No persona,FPD contact,2.24,2.2384,results/v6_tab_ablation.csv,P2_nopersona,own,fpd_contact,,direct
+Table (prior ablation),No persona,Skate,0.52,0.5242,results/v6_tab_ablation.csv,P2_nopersona,own,skate,,direct
+Table (prior ablation),No persona,IoU,0.51,0.5083,results/v6_tab_ablation.csv,P2_nopersona,own,iou,,direct
+Table (prior ablation),No persona,Track. cm,5.9,5.9115,results/v6_tab_ablation.csv,P2_nopersona,own,track_cm,,direct
+Table (prior ablation),No persona,Spread,0.19,0.1929,results/v6_tab_ablation.csv,P2_nopersona,own,spread_amp,,direct
+Table (prior ablation),No persona,Lean -> 1,1.00,0.9986,results/sweep_slopes/v6_sweeps_nopersona_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),ID only,FPD pose,0.32,0.3170,results/v6_tab_ablation.csv,P3_idonly,own,fpd_static,,direct
+Table (prior ablation),ID only,FPD contact,1.70,1.6967,results/v6_tab_ablation.csv,P3_idonly,own,fpd_contact,,direct
+Table (prior ablation),ID only,Skate,0.49,0.4885,results/v6_tab_ablation.csv,P3_idonly,own,skate,,direct
+Table (prior ablation),ID only,IoU,0.54,0.5410,results/v6_tab_ablation.csv,P3_idonly,own,iou,,direct
+Table (prior ablation),ID only,Track. cm,5.4,5.3637,results/v6_tab_ablation.csv,P3_idonly,own,track_cm,,direct
+Table (prior ablation),ID only,Spread,0.69,0.6858,results/v6_tab_ablation.csv,P3_idonly,own,spread_amp,,direct
+Table (prior ablation),ID only,Lean -> 1,0.82,0.8223,results/sweep_slopes/v6_sweeps_idonly_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),Attributes only,FPD pose,0.39,0.3907,results/v6_tab_ablation.csv,P4_attronly,own,fpd_static,,direct
+Table (prior ablation),Attributes only,FPD contact,2.00,1.9963,results/v6_tab_ablation.csv,P4_attronly,own,fpd_contact,,direct
+Table (prior ablation),Attributes only,Skate,0.50,0.5023,results/v6_tab_ablation.csv,P4_attronly,own,skate,,direct
+Table (prior ablation),Attributes only,IoU,0.53,0.5251,results/v6_tab_ablation.csv,P4_attronly,own,iou,,direct
+Table (prior ablation),Attributes only,Track. cm,5.7,5.7111,results/v6_tab_ablation.csv,P4_attronly,own,track_cm,,direct
+Table (prior ablation),Attributes only,Spread,0.62,0.6219,results/v6_tab_ablation.csv,P4_attronly,own,spread_amp,,direct
+Table (prior ablation),Attributes only,Lean -> 1,0.74,0.7446,results/sweep_slopes/v6_sweeps_attronly_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),CLIP prompt persona,FPD pose,0.34,0.3427,results/v6_tab_ablation.csv,P5_text,own,fpd_static,,direct
+Table (prior ablation),CLIP prompt persona,FPD contact,1.74,1.7449,results/v6_tab_ablation.csv,P5_text,own,fpd_contact,,direct
+Table (prior ablation),CLIP prompt persona,Skate,0.52,0.5183,results/v6_tab_ablation.csv,P5_text,own,skate,,direct
+Table (prior ablation),CLIP prompt persona,IoU,0.53,0.5346,results/v6_tab_ablation.csv,P5_text,own,iou,,direct
+Table (prior ablation),CLIP prompt persona,Track. cm,6.0,6.0379,results/v6_tab_ablation.csv,P5_text,own,track_cm,,direct
+Table (prior ablation),CLIP prompt persona,Spread,0.70,0.6992,results/v6_tab_ablation.csv,P5_text,own,spread_amp,,direct
+Table (prior ablation),CLIP prompt persona,Lean -> 1,0.78,0.7796,results/sweep_slopes/v6_sweeps_text_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),4 blocks x 256,FPD pose,0.35,0.3468,results/v6_tab_ablation.csv,S4_4x256,own,fpd_static,,direct
+Table (prior ablation),4 blocks x 256,FPD contact,1.87,1.8697,results/v6_tab_ablation.csv,S4_4x256,own,fpd_contact,,direct
+Table (prior ablation),4 blocks x 256,Skate,0.50,0.4990,results/v6_tab_ablation.csv,S4_4x256,own,skate,,direct
+Table (prior ablation),4 blocks x 256,IoU,0.48,0.4836,results/v6_tab_ablation.csv,S4_4x256,own,iou,,direct
+Table (prior ablation),4 blocks x 256,Track. cm,4.2,4.2270,results/v6_tab_ablation.csv,S4_4x256,own,track_cm,,direct
+Table (prior ablation),4 blocks x 256,Spread,0.61,0.6116,results/v6_tab_ablation.csv,S4_4x256,own,spread_amp,,direct
+Table (prior ablation),4 blocks x 256,Lean -> 1,0.81,0.8142,results/sweep_slopes/v6_sweeps_4x256_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),"Time token, no DiT blocks",FPD pose,0.35,0.3493,results/v6_tab_ablation.csv,S5_token,own,fpd_static,,direct
+Table (prior ablation),"Time token, no DiT blocks",FPD contact,1.73,1.7332,results/v6_tab_ablation.csv,S5_token,own,fpd_contact,,direct
+Table (prior ablation),"Time token, no DiT blocks",Skate,0.46,0.4586,results/v6_tab_ablation.csv,S5_token,own,skate,,direct
+Table (prior ablation),"Time token, no DiT blocks",IoU,0.54,0.5444,results/v6_tab_ablation.csv,S5_token,own,iou,,direct
+Table (prior ablation),"Time token, no DiT blocks",Track. cm,3.7,3.7290,results/v6_tab_ablation.csv,S5_token,own,track_cm,,direct
+Table (prior ablation),"Time token, no DiT blocks",Spread,0.72,0.7231,results/v6_tab_ablation.csv,S5_token,own,spread_amp,,direct
+Table (prior ablation),"Time token, no DiT blocks",Lean -> 1,0.80,0.7989,results/sweep_slopes/v6_sweeps_token_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),History token never dropped,FPD pose,0.32,0.3202,results/v6_tab_ablation.csv,S7_nohdrop,own,fpd_static,,direct
+Table (prior ablation),History token never dropped,FPD contact,1.60,1.6014,results/v6_tab_ablation.csv,S7_nohdrop,own,fpd_contact,,direct
+Table (prior ablation),History token never dropped,Skate,0.47,0.4709,results/v6_tab_ablation.csv,S7_nohdrop,own,skate,,direct
+Table (prior ablation),History token never dropped,IoU,0.54,0.5415,results/v6_tab_ablation.csv,S7_nohdrop,own,iou,,direct
+Table (prior ablation),History token never dropped,Track. cm,5.4,5.3981,results/v6_tab_ablation.csv,S7_nohdrop,own,track_cm,,direct
+Table (prior ablation),History token never dropped,Spread,0.69,0.6878,results/v6_tab_ablation.csv,S7_nohdrop,own,spread_amp,,direct
+Table (prior ablation),History token never dropped,Lean -> 1,0.82,0.8193,results/sweep_slopes/v6_sweeps_nohdrop_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),Mirror motion only,FPD pose,0.30,0.3048,results/v6_tab_ablation.csv,S8_mskelno,own,fpd_static,,direct
+Table (prior ablation),Mirror motion only,FPD contact,1.63,1.6291,results/v6_tab_ablation.csv,S8_mskelno,own,fpd_contact,,direct
+Table (prior ablation),Mirror motion only,Skate,0.48,0.4843,results/v6_tab_ablation.csv,S8_mskelno,own,skate,,direct
+Table (prior ablation),Mirror motion only,IoU,0.54,0.5362,results/v6_tab_ablation.csv,S8_mskelno,own,iou,,direct
+Table (prior ablation),Mirror motion only,Track. cm,4.7,4.7325,results/v6_tab_ablation.csv,S8_mskelno,own,track_cm,,direct
+Table (prior ablation),Mirror motion only,Spread,0.71,0.7084,results/v6_tab_ablation.csv,S8_mskelno,own,spread_amp,,direct
+Table (prior ablation),Mirror motion only,Lean -> 1,0.78,0.7837,results/sweep_slopes/v6_sweeps_mskelno_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (prior ablation),No mirroring,FPD pose,0.26,0.2600,results/v6_tab_ablation.csv,S9_nomirror,own,fpd_static,,direct
+Table (prior ablation),No mirroring,FPD contact,1.54,1.5404,results/v6_tab_ablation.csv,S9_nomirror,own,fpd_contact,,direct
+Table (prior ablation),No mirroring,Skate,0.48,0.4824,results/v6_tab_ablation.csv,S9_nomirror,own,skate,,direct
+Table (prior ablation),No mirroring,IoU,0.52,0.5160,results/v6_tab_ablation.csv,S9_nomirror,own,iou,,direct
+Table (prior ablation),No mirroring,Track. cm,3.3,3.3300,results/v6_tab_ablation.csv,S9_nomirror,own,track_cm,,direct
+Table (prior ablation),No mirroring,Spread,0.70,0.6994,results/v6_tab_ablation.csv,S9_nomirror,own,spread_amp,,direct
+Table (prior ablation),No mirroring,Lean -> 1,0.90,0.8998,results/sweep_slopes/v6_sweeps_nomirror_slopes.csv,,,lean_fwd_deg,/ 149.78 (data forward-lean slope),direct
+Table (data design),Captured grid,Lean slope fwd,22,21.7267,results/sweep_slopes/v3_sweeps_latfm_grid_v5_idattr_slopes.csv,,,lean_fwd_deg,,direct
+Table (data design),Captured grid,Lean slope side,-8,-8.3492,results/sweep_slopes/v3_sweeps_latfm_grid_v5_idattr_slopes.csv,,,lean_side_deg,,direct
+Table (data design),Geometric copies,Lean slope fwd,-77,-77.2596,results/sweep_slopes/v3_sweeps_latfm_copies_v5_idattr_slopes.csv,,,lean_fwd_deg,,direct
+Table (data design),Geometric copies,Lean slope side,6,5.7964,results/sweep_slopes/v3_sweeps_latfm_copies_v5_idattr_slopes.csv,,,lean_side_deg,,direct
+Table (data design),MotionPersona-X,Lean slope fwd,105,105.0870,results/sweep_slopes/v6_sweeps_slopes.csv,,,lean_fwd_deg,,direct
+Table (data design),MotionPersona-X,Lean slope side,52,51.6374,results/sweep_slopes/v6_sweeps_slopes.csv,,,lean_side_deg,,direct
+Table (data design),MotionPersona-X (data),Lean slope fwd,150,149.7800,results/tab_data_all.csv,MotionPersona-X (data),,lean_fwd,,direct
+Table (data design),MotionPersona-X (data),Lean slope side,65,64.9500,results/tab_data_all.csv,MotionPersona-X (data),,lean_side,,direct
+Sec. 6 text,Captured grid on held-out bodies,Pen. %,73,73.4459,results/v3_tab_main.csv,T3_grid,heldout,pen,x100,direct
+Sec. 6 text,Decoder alone gets the target body,Lean slope fwd,78,78.0571,results/sweep_slopes/v6_sweeps_split_decoder_slopes.csv,,,lean_fwd_deg,,direct
+Sec. 6 text,Both stages get the target body (metres),Lean slope fwd,125,124.9110,results/sweep_slopes/v6_sweeps_split_full_m_slopes.csv,,,lean_fwd_deg,,direct

@@ -1,0 +1,139 @@
+name: latfm_v6_v6
+seed: 1024
+resume: null
+init_from: null
+overwrite: false
+paths:
+  save: save
+  run_dir: save/final_v6/latfm_v6_v6
+export:
+  num_samples: 16
+  seed: 0
+  use_ema: false
+  sample: true
+  raw_prefix: false
+  foot_lock:
+    enabled: false
+    mode: runtime
+    keep_unlocked: true
+    vel_thr: 2.0
+    height_thr: 5.0
+    vote: 3
+    min_gap: 2
+    min_len: 3
+    ground: null
+    plant: false
+    blend: 0.1
+    lock_dist: 15.0
+    unlock_dist: 25.0
+    soft: 0.05
+    hard: 0.9
+    iters: 5000
+    pin: null
+    max_ext: 0.98
+    softening: 0.5
+checks:
+  ddp_sanity: true
+  finite_guard: true
+data:
+  name: retarget_v1
+  path: data/_process/retarget_v1
+  past_frame: 10
+  future_frame: 45
+  offset_frame: 1
+  limited_num: -1
+  batch_size: 1024
+  workers: 8
+  pin_memory: true
+  drop_last: true
+  prefetch_factor: 4
+  prewarm: true
+  seed: 0
+  mirror_prob: 0.5
+  mirror_skel: true
+  skel_root_basis: sole
+  text_source: text_feat
+  traj_pad: 18
+  sampler: balanced
+  balance_by:
+  - subject
+  holdout: null
+  split: data/eval/split_v2
+  split_apply: null
+  attr_shuffle: null
+  end_token_prob: 0.0
+  clip_len: 55
+  split_sha:
+    heldout_bodies: 0044a6431fb8401124f994535f08d144caef66ddcaf1a7bca7e61eead3c9c403
+    sweep_bodies: 6b265980464a1031e34ac16e9f482c29fbf0c18a015451a1c5b5a3372eb8ca99
+    withheld_cells: 47068fee12749b011f7a8da842932fc84cbdee4457c4f397f9058a0875b46e22
+    heldout_takes: ee8834ad4c84b9b4d7253db96de59e0953bc6a0a608d7788db73f6c60adeee82
+model:
+  rot_req: 6d
+  latent_dim: 384
+  ff_size: 1024
+  num_heads: 4
+  num_layers: 8
+  dropout: 0.2
+  cond_mask_prob: 0.15
+  style_cond: embed
+  persona_cond: id_attr
+diffusion:
+  type: latfm
+  vae_ckpt: save/codec_v6/vae_v6_v6/best.ckpt
+  time_bins: 1000
+  sample_steps: 8
+  sampler: euler
+  z_posterior_sample: true
+  use_shape: true
+  arch: dit
+  pos: abs
+  rope_base: 10000.0
+  grad_ckpt: true
+  t_sampling: uniform
+  t_ln_mean: 0.0
+  t_ln_std: 1.0
+  num_train_timesteps: 1000
+  beta_schedule: squaredcos_cap_v2
+  prediction_type: sample
+  variance_type: fixed_small
+  clip_sample: false
+  num_inference_steps: null
+  delta: false
+loss:
+  mse: true
+  geo3d: true
+  vel: true
+  diff: true
+  contact: false
+  contact_w: 1.0
+  accel: false
+  accel_w: 5.0
+continuity:
+  enabled: false
+  seam:
+    window: 5
+    w_pos: 0.5
+    w_vel: 0.5
+    w_acc: 0.25
+    use_xyz: true
+trainer:
+  epochs: 100
+  lr: 0.0001
+  weight_decay: 0.005
+  lr_min_ratio: 0.1
+  ema:
+    enabled: true
+    decay: 0.995
+    use_for_eval: false
+  save_freq: 10
+  best_after: 10
+  save_last: true
+  log_interval: null
+  accelerator: auto
+  devices: auto
+  precision: 32-true
+  limit_train_batches: 1500
+  accumulate: 1
+  profiler: null
+  progress_bar: true

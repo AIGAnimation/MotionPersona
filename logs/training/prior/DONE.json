@@ -1,0 +1,20 @@
+{
+ "codec": "save/codec_v6/vae_v6_v6",
+ "codec_best_sha256": "8a95e72a54408f82c555d56580f835dc40960b51ea1ea4b2c17f011754969f8b",
+ "overrides": "experiment=final_prior name=latfm_v6_v6 paths.run_dir=save/final_v6/latfm_v6_v6 data.name=retarget_v1 data.path=data/_process/retarget_v1 data.batch_size=1024 trainer.epochs=100 trainer.limit_train_batches=1500 trainer.accumulate=1 diffusion.vae_ckpt=save/codec_v6/vae_v6_v6/best.ckpt ",
+ "finished": "2026-09-13 22:45:04",
+ "ckpt_sha256": {
+  "best.ckpt": "4eaa1eb7cad4c6fbc8feccddc3d4afd6d019e9a260cc3434d08328434e1571c3",
+  "last.ckpt": "8ef399842fca234ca1b1b62918b38511704d3cd831d8937363b848c58a078d3f",
+  "weights_10.ckpt": "8a8d83ea88b745872db2e15f3727387f0acf9386ba6325a0072fa8e54d172b51",
+  "weights_20.ckpt": "0dc51c912d0fa11ceb190ce85fe778bbe0164738acc722c173f69d5ff9a7de39",
+  "weights_30.ckpt": "dc918f9d7a577196a3f153e16dc4d8c70b9e85712ead0b1f2f9423bce37b5acb",
+  "weights_40.ckpt": "34ef9c244d420b3bf5028ad47011782568200aa8ad9a9c66559b1667718c6f3d",
+  "weights_50.ckpt": "9f355de2d88b4601d4aec21630e1103bcff2890c10d9d386e856cacbf4376b1e",
+  "weights_60.ckpt": "1fc6919f70204d324ffdcd4d676158410829d1a9e7241b94de3228ebcdf8797a",
+  "weights_70.ckpt": "0cf7a68df2284e8197ff0b4268ef57ed8a950eca33ebf902d6dcf70bb633dcc0",
+  "weights_80.ckpt": "0b01c4aa9ccac389f0c17efbaff457a3e49c482630f33ff031347a5e360966d0",
+  "weights_90.ckpt": "b16d621a7692d81ee646e4446027a04d3eb775c592f88812d77fefbd4d2cb8e0"
+ },
+ "recipe": "ranks x 1024 x it x epochs as in `overrides` (60 ep = the S6 clip budget 368.6M; 100 ep = A119); vae_ckpt + the listed overrides differ"
+}
